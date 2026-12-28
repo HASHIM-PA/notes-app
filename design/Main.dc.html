@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Home</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>body{margin:0}</style>
+</helmet>
+<div style="width:390px;height:844px;box-sizing:border-box;position:relative;overflow:hidden;background:#FBFCFA;color:#14201A;font-family:'Plus Jakarta Sans',sans-serif;padding:36px 20px;display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;justify-content:space-between;align-items:center"><h1 style="margin:0;font-size:28px">My notes</h1><span style="font-size:12px;font-weight:600;background:#DDF6E2;color:#145C2E;padding:7px 12px;border-radius:999px">Backed up</span></div>
+<div style="display:flex;gap:8px;font-size:13px;font-weight:600">
+<button style="min-height:44px;padding:0 18px;border:0;border-radius:999px;background:#14201A;color:#fff;font:inherit">All</button>
+<button style="min-height:44px;padding:0 16px;border:1px solid #DDE3DE;border-radius:999px;background:#fff;color:#14201A;font:inherit">Shop</button>
+<button style="min-height:44px;padding:0 16px;border:1px solid #DDE3DE;border-radius:999px;background:#fff;color:#14201A;font:inherit">Study</button>
+<button style="min-height:44px;padding:0 16px;border:1px solid #DDE3DE;border-radius:999px;background:#fff;color:#14201A;font:inherit">Sketches</button>
+</div>
+<div style="background:#E6DCFB;border-radius:26px;padding:20px"><div style="font-size:12px;font-weight:600;color:#4B3D73">Shop</div><h2 style="margin:6px 0;font-size:20px">Weekly stock list</h2><p style="margin:0;font-size:13px;line-height:1.5">Items to reorder before Friday, with supplier names.</p><div style="margin-top:14px;font-size:12px;color:#4B3D73">28 Dec, 10:15</div></div>
+<div style="background:#FCF1BD;border-radius:26px;padding:20px"><div style="font-size:12px;font-weight:600;color:#665610">Study</div><h2 style="margin:6px 0;font-size:20px">Revision plan</h2><p style="margin:0;font-size:13px;line-height:1.5">Maths on Monday, physics on Wednesday.</p><div style="margin-top:14px;font-size:12px;color:#665610">27 Dec, 21:40</div></div>
+<button style="height:130px;width:100%;border:2px dashed #B23A48;border-radius:18px;background:#FFF5F6;color:#B23A48;font:inherit;font-weight:700;font-size:15px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:0"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM12 10v7M9 13.5h6"/></svg>Add new page</button>
+<nav aria-label="Main" style="position:absolute;left:78px;right:78px;bottom:24px;background:#14201A;border-radius:999px;padding:8px;display:flex;justify-content:space-between">
+<button aria-label="Search" style="width:52px;height:52px;border:0;border-radius:50%;background:#2A3930;color:#fff"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+<button aria-label="New note" style="width:52px;height:52px;border:0;border-radius:50%;background:#7EE08F;color:#14201A"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+<button aria-label="Folders" style="width:52px;height:52px;border:0;border-radius:50%;background:#2A3930;color:#fff"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h6l2 2h10v11H3z"/></svg></button>
+</nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic { renderVals() { return {}; } }
+</script>
+</body>
+</html>
